@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment variables
+.env
+*.env
+
+# Data files
+data/raw/*
+data/processed/*
+!data/.gitkeep
+
+# Models
+models/*.pkl
+models/*.h5
+*.joblib
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# AWS credentials
+*.pem
+credentials
+config
+
+# Docker
+docker-compose.override.yml
